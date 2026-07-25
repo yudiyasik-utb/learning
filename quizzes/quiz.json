@@ -1,0 +1,8 @@
+{
+  "title": "Tes Formatif: Buyer Persona",
+  "questions": [
+    {"q":"Apa itu Buyer Persona?","options":["Daftar produk","Profil pelanggan ideal","Strategi harga"],"correct":1},
+    {"q":"Contoh elemen psikografi adalah:","options":["Usia","Pendapatan","Hobi & nilai"],"correct":2},
+    {"q":"Social listening berguna untuk:","options":["Mencatat stok barang","Memantau percakapan pelanggan","Membuat invoice"],"correct":1}
+  ]
+}
